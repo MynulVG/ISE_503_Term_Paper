@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the original article and this repository."
+title: "Replication and Extension of the Benders by Batch Algorithm for Two-Stage Stochastic Linear Programs"
+type: software
+authors:
+  - family-names: Mahin
+    given-names: Mohammad Mynul Islam
+    affiliation: "King Fahd University of Petroleum and Minerals"
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/MynulVG/ISE_503_Term_Paper"
+keywords:
+  - stochastic programming
+  - Benders decomposition
+  - Benders by batch
+  - replication
+references:
+  - type: article
+    authors:
+      - family-names: Blanchot
+        given-names: Xavier
+      - family-names: Clautiaux
+        given-names: François
+      - family-names: Detienne
+        given-names: Boris
+      - family-names: Froger
+        given-names: Aurélien
+      - family-names: Ruiz
+        given-names: Manuel
+    title: "The Benders by batch algorithm: Design and stabilization of an enhanced algorithm to solve multicut Benders reformulation of two-stage stochastic programs"
+    journal: "European Journal of Operational Research"
+    volume: 309
+    issue: 1
+    start: 202
+    end: 216
+    year: 2023
+    doi: 10.1016/j.ejor.2023.01.004

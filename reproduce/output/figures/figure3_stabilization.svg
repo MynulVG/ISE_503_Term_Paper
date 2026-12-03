@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="355.74pt" height="262.86299pt" viewBox="0 0 355.74 262.86299" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 262.86299 
+L 355.74 262.86299 
+L 355.74 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 63.42 235.008 
+L 353.58 235.008 
+L 353.58 2.16 
+L 63.42 2.16 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 79.398336 12.744 
+L 101.155171 12.744 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 84.758693 30.384 
+L 88.897968 30.384 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 86.676147 48.024 
+L 92.136142 48.024 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 88.864968 65.664 
+L 95.661283 65.664 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 111.366001 83.304 
+L 125.363265 83.304 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 126.053516 100.944 
+L 143.071964 100.944 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 127.308704 118.584 
+L 158.806487 118.584 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 135.096173 136.224 
+L 167.603473 136.224 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 136.473856 153.864 
+L 142.842167 153.864 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 146.63174 171.504 
+L 192.209785 171.504 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 154.103585 189.144 
+L 184.57442 189.144 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 211.329894 206.784 
+L 334.564912 206.784 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 218.279109 224.424 
+L 201.697057 224.424 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #bfbfbf; stroke-linecap: square"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_14">
+      <path d="M 94.508571 235.008 
+L 94.508571 2.16 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15">
+      <defs>
+       <path id="m9357defb1d" d="M 0 0 
+L 0 -4 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9357defb1d" x="94.508571" y="235.008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="line2d_16">
+      <defs>
+       <path id="mdae8b321a9" d="M 0 0 
+L 0 4 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mdae8b321a9" x="94.508571" y="2.16" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="94.508571" y="244.941838" transform="rotate(-0 94.508571 244.941838)">1.2</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_17">
+      <path d="M 135.96 235.008 
+L 135.96 2.16 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m9357defb1d" x="135.96" y="235.008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mdae8b321a9" x="135.96" y="2.16" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="135.96" y="244.941838" transform="rotate(-0 135.96 244.941838)">1.4</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_20">
+      <path d="M 177.411429 235.008 
+L 177.411429 2.16 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m9357defb1d" x="177.411429" y="235.008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mdae8b321a9" x="177.411429" y="2.16" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="177.411429" y="244.941838" transform="rotate(-0 177.411429 244.941838)">1.6</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_23">
+      <path d="M 218.862857 235.008 
+L 218.862857 2.16 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m9357defb1d" x="218.862857" y="235.008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#mdae8b321a9" x="218.862857" y="2.16" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="218.862857" y="244.941838" transform="rotate(-0 218.862857 244.941838)">1.8</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_26">
+      <path d="M 260.314286 235.008 
+L 260.314286 2.16 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m9357defb1d" x="260.314286" y="235.008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mdae8b321a9" x="260.314286" y="2.16" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="260.314286" y="244.941838" transform="rotate(-0 260.314286 244.941838)">2.0</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_29">
+      <path d="M 301.765714 235.008 
+L 301.765714 2.16 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m9357defb1d" x="301.765714" y="235.008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#mdae8b321a9" x="301.765714" y="2.16" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="301.765714" y="244.941838" transform="rotate(-0 301.765714 244.941838)">2.2</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_32">
+      <path d="M 343.217143 235.008 
+L 343.217143 2.16 
+" clip-path="url(#p342755cc0e)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m9357defb1d" x="343.217143" y="235.008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#mdae8b321a9" x="343.217143" y="2.16" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="343.217143" y="244.941838" transform="rotate(-0 343.217143 244.941838)">2.4</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-weight: 700; font-size: 10.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: middle" x="208.5" y="258.384787" transform="rotate(-0 208.5 258.384787)">Geometric mean of the time ratio to the fastest setting</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_35"/>
+     <g id="text_9">
+      <!-- $\mathbf{\gamma}$ = 0.5, $\mathbf{\rho}$ = 0.5 -->
+      <g transform="translate(2.16 15.960919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">5</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">5</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_36"/>
+     <g id="text_10">
+      <!-- $\mathbf{\gamma}$ = 0.5 (basic) -->
+      <g transform="translate(4.63 33.709)">
+       <text>
+        <tspan x="0" y="-0.40625" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="3.952148" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">5</tspan>
+        <tspan x="25.990479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="28.365479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">(</tspan>
+        <tspan x="31.529053" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">b</tspan>
+        <tspan x="36.8125" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">a</tspan>
+        <tspan x="41.5625" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">s</tspan>
+        <tspan x="45.259521" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">i</tspan>
+        <tspan x="47.898926" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">c</tspan>
+        <tspan x="52.115479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">)</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_37"/>
+     <g id="text_11">
+      <!-- $\mathbf{\gamma}$ = 0.5, $\mathbf{\rho}$ = 0.1 -->
+      <g transform="translate(2.16 51.240919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">5</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_38"/>
+     <g id="text_12">
+      <!-- $\mathbf{\gamma}$ = 0.9, $\mathbf{\rho}$ = 0.5 -->
+      <g transform="translate(2.16 68.880919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">9</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">5</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_39"/>
+     <g id="text_13">
+      <!-- $\mathbf{\gamma}$ = 0.9, $\mathbf{\rho}$ = 0.1 -->
+      <g transform="translate(2.16 86.520919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">9</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_40"/>
+     <g id="text_14">
+      <!-- $\mathbf{\gamma}$ = 0.9 (basic) -->
+      <g transform="translate(4.63 104.269)">
+       <text>
+        <tspan x="0" y="-0.40625" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="3.952148" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">9</tspan>
+        <tspan x="25.990479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="28.365479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">(</tspan>
+        <tspan x="31.529053" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">b</tspan>
+        <tspan x="36.8125" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">a</tspan>
+        <tspan x="41.5625" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">s</tspan>
+        <tspan x="45.259521" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">i</tspan>
+        <tspan x="47.898926" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">c</tspan>
+        <tspan x="52.115479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">)</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_41"/>
+     <g id="text_15">
+      <!-- $\mathbf{\gamma}$ = 0.1, $\mathbf{\rho}$ = 0.1 -->
+      <g transform="translate(2.16 121.800919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">1</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">1</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_42"/>
+     <g id="text_16">
+      <!-- $\mathbf{\gamma}$ = 0.9, $\mathbf{\rho}$ = 0.9 -->
+      <g transform="translate(2.16 139.440919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">9</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">9</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_43"/>
+     <g id="text_17">
+      <!-- $\mathbf{\gamma}$ = 0.1 (basic) -->
+      <g transform="translate(4.63 157.189)">
+       <text>
+        <tspan x="0" y="-0.40625" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="3.952148" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">1</tspan>
+        <tspan x="25.990479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="28.365479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">(</tspan>
+        <tspan x="31.529053" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">b</tspan>
+        <tspan x="36.8125" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">a</tspan>
+        <tspan x="41.5625" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">s</tspan>
+        <tspan x="45.259521" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">i</tspan>
+        <tspan x="47.898926" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">c</tspan>
+        <tspan x="52.115479" y="-0.40625" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">)</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_44"/>
+     <g id="text_18">
+      <!-- $\mathbf{\gamma}$ = 0.1, $\mathbf{\rho}$ = 0.5 -->
+      <g transform="translate(2.16 174.720919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">1</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">5</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_45"/>
+     <g id="text_19">
+      <!-- $\mathbf{\gamma}$ = 0.5, $\mathbf{\rho}$ = 0.9 -->
+      <g transform="translate(2.16 192.360919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">5</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">9</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_46"/>
+     <g id="text_20">
+      <!-- $\mathbf{\gamma}$ = 0.1, $\mathbf{\rho}$ = 0.9 -->
+      <g transform="translate(2.16 210.000919)">
+       <text>
+        <tspan x="0" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">γ</tspan>
+        <tspan x="30.740479" y="-0.6875" style="font-style: italic; font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">ρ</tspan>
+        <tspan x="3.952148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="6.327148" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="11.740479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="14.115479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="18.865479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="21.240479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">1</tspan>
+        <tspan x="25.990479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">,</tspan>
+        <tspan x="28.365479" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="35.634277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="38.009277" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">=</tspan>
+        <tspan x="43.422607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'"> </tspan>
+        <tspan x="45.797607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">0</tspan>
+        <tspan x="50.547607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">.</tspan>
+        <tspan x="52.922607" y="-0.6875" style="font-weight: 700; font-size: 9.5px; font-family: 'Liberation Serif'">9</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_47"/>
+     <g id="text_21">
+      <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: end" x="59.92" y="227.720055" transform="rotate(-0 59.92 227.720055)">Unstabilized</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 63.42 235.008 
+L 63.42 2.16 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 353.58 235.008 
+L 353.58 2.16 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 63.42 235.008 
+L 353.58 235.008 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 63.42 2.16 
+L 353.58 2.16 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="mfdb487b8ae" d="M 0 2.915476 
+C 0.773193 2.915476 1.514823 2.608283 2.061553 2.061553 
+C 2.608283 1.514823 2.915476 0.773193 2.915476 0 
+C 2.915476 -0.773193 2.608283 -1.514823 2.061553 -2.061553 
+C 1.514823 -2.608283 0.773193 -2.915476 0 -2.915476 
+C -0.773193 -2.915476 -1.514823 -2.608283 -2.061553 -2.061553 
+C -2.608283 -1.514823 -2.915476 -0.773193 -2.915476 0 
+C -2.915476 0.773193 -2.608283 1.514823 -2.061553 2.061553 
+C -1.514823 2.608283 -0.773193 2.915476 0 2.915476 
+z
+" style="stroke: #0072b2"/>
+    </defs>
+    <g clip-path="url(#p342755cc0e)">
+     <use xlink:href="#mfdb487b8ae" x="79.398336" y="12.744" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="84.758693" y="30.384" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="86.676147" y="48.024" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="88.864968" y="65.664" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="111.366001" y="83.304" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="126.053516" y="100.944" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="127.308704" y="118.584" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="135.096173" y="136.224" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="136.473856" y="153.864" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="146.63174" y="171.504" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="154.103585" y="189.144" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="211.329894" y="206.784" style="fill: #0072b2; stroke: #0072b2"/>
+     <use xlink:href="#mfdb487b8ae" x="218.279109" y="224.424" style="fill: #0072b2; stroke: #0072b2"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="m22448e86e8" d="M -2.738613 2.738613 
+L 2.738613 2.738613 
+L 2.738613 -2.738613 
+L -2.738613 -2.738613 
+z
+" style="stroke: #e69f00"/>
+    </defs>
+    <g clip-path="url(#p342755cc0e)">
+     <use xlink:href="#m22448e86e8" x="101.155171" y="12.744" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="88.897968" y="30.384" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="92.136142" y="48.024" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="95.661283" y="65.664" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="125.363265" y="83.304" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="143.071964" y="100.944" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="158.806487" y="118.584" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="167.603473" y="136.224" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="142.842167" y="153.864" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="192.209785" y="171.504" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="184.57442" y="189.144" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="334.564912" y="206.784" style="fill: #e69f00; stroke: #e69f00"/>
+     <use xlink:href="#m22448e86e8" x="201.697057" y="224.424" style="fill: #e69f00; stroke: #e69f00"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="patch_7">
+     <path d="M 265.195781 34.844766 
+L 349.08 34.844766 
+L 349.08 6.66 
+L 265.195781 6.66 
+z
+" style="fill: #ffffff; stroke: #bfbfbf; stroke-linejoin: miter"/>
+    </g>
+    <g id="PathCollection_3">
+     <g>
+      <use xlink:href="#mfdb487b8ae" x="277.795781" y="14.1975" style="fill: #0072b2; stroke: #0072b2"/>
+     </g>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: start" x="293.995781" y="16.56" transform="rotate(-0 293.995781 16.56)">Batch size 1%</text>
+    </g>
+    <g id="PathCollection_4">
+     <g>
+      <use xlink:href="#m22448e86e8" x="277.795781" y="26.939883" style="fill: #e69f00; stroke: #e69f00"/>
+     </g>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 9px; font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; text-anchor: start" x="293.995781" y="29.302383" transform="rotate(-0 293.995781 29.302383)">Batch size 5%</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p342755cc0e">
+   <rect x="63.42" y="2.16" width="290.16" height="232.848"/>
+  </clipPath>
+ </defs>
+</svg>

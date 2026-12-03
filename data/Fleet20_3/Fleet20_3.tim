@@ -1,0 +1,5 @@
+TIME          XXX 
+PERIODS
+    ST150     VT0                 TIME1 
+    ET15T150  NC1T150             TIME2
+ENDATA 

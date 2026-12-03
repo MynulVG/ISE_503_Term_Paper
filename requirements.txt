@@ -1,0 +1,9 @@
+# versions used for the study (Python 3.12 on the KFUPM HPC cluster)
+highspy==1.15.1        # HiGHS LP/QP solver
+clarabel==0.11.1       # QP master problem of the level bundle method
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2,<3
+matplotlib>=3.8
+tabulate>=0.9          # markdown tables in reproduce/make_tables.py
+jupyterlab>=4.0        # to run the study notebooks

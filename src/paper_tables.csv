@@ -1,0 +1,561 @@
+table,problem,N,method,paper_time,paper_ratio
+T3,LandS,1000,Classic monocut,2,3.0
+T3,LandS,1000,Classic multicut,0.75,1.1
+T3,LandS,1000,BbB 1%,2,2.7
+T3,LandS,1000,BbB 5%,0.83,1.3
+T3,LandS,1000,BbB 10%,0.72,1.1
+T3,LandS,1000,BbB 20%,0.66,1.0
+T3,LandS,5000,Classic monocut,11,1.7
+T3,LandS,5000,Classic multicut,9,1.5
+T3,LandS,5000,BbB 1%,13,2.2
+T3,LandS,5000,BbB 5%,8,1.3
+T3,LandS,5000,BbB 10%,7,1.1
+T3,LandS,5000,BbB 20%,6,1.0
+T3,LandS,10000,Classic monocut,22,1.1
+T3,LandS,10000,Classic multicut,29,1.5
+T3,LandS,10000,BbB 1%,38,2.0
+T3,LandS,10000,BbB 5%,25,1.3
+T3,LandS,10000,BbB 10%,21,1.1
+T3,LandS,10000,BbB 20%,20,1.0
+T3,LandS,20000,Classic monocut,45,1.0
+T3,LandS,20000,Classic multicut,105,2.3
+T3,LandS,20000,BbB 1%,130,2.9
+T3,LandS,20000,BbB 5%,89,2.0
+T3,LandS,20000,BbB 10%,80,1.8
+T3,LandS,20000,BbB 20%,72,1.6
+T3,gbd,1000,Classic monocut,2,3.3
+T3,gbd,1000,Classic multicut,0.94,1.4
+T3,gbd,1000,BbB 1%,2,3.6
+T3,gbd,1000,BbB 5%,0.65,1.0
+T3,gbd,1000,BbB 10%,0.84,1.3
+T3,gbd,1000,BbB 20%,0.96,1.5
+T3,gbd,5000,Classic monocut,12,1.9
+T3,gbd,5000,Classic multicut,10,1.7
+T3,gbd,5000,BbB 1%,16,2.5
+T3,gbd,5000,BbB 5%,6,1.0
+T3,gbd,5000,BbB 10%,7,1.1
+T3,gbd,5000,BbB 20%,8,1.3
+T3,gbd,10000,Classic monocut,23,1.2
+T3,gbd,10000,Classic multicut,33,1.7
+T3,gbd,10000,BbB 1%,47,2.5
+T3,gbd,10000,BbB 5%,19,1.0
+T3,gbd,10000,BbB 10%,22,1.2
+T3,gbd,10000,BbB 20%,25,1.3
+T3,gbd,20000,Classic monocut,48,1.0
+T3,gbd,20000,Classic multicut,121,2.5
+T3,gbd,20000,BbB 1%,96,2.0
+T3,gbd,20000,BbB 5%,61,1.3
+T3,gbd,20000,BbB 10%,71,1.5
+T3,gbd,20000,BbB 20%,87,1.8
+T3,ssn,1000,Classic monocut,2408,611.6
+T3,ssn,1000,Classic multicut,7,1.8
+T3,ssn,1000,BbB 1%,6,1.6
+T3,ssn,1000,BbB 5%,4,1.0
+T3,ssn,1000,BbB 10%,4,1.1
+T3,ssn,1000,BbB 20%,5,1.2
+T3,ssn,5000,Classic monocut,13460,590.1
+T3,ssn,5000,Classic multicut,57,2.5
+T3,ssn,5000,BbB 1%,32,1.4
+T3,ssn,5000,BbB 5%,24,1.0
+T3,ssn,5000,BbB 10%,28,1.2
+T3,ssn,5000,BbB 20%,32,1.4
+T3,ssn,10000,Classic monocut,25901,444.1
+T3,ssn,10000,Classic multicut,188,3.2
+T3,ssn,10000,BbB 1%,71,1.2
+T3,ssn,10000,BbB 5%,79,1.3
+T3,ssn,10000,BbB 10%,59,1.0
+T3,ssn,10000,BbB 20%,79,1.3
+T3,ssn,20000,Classic monocut,inf,>364.8
+T3,ssn,20000,Classic multicut,488,4.1
+T3,ssn,20000,BbB 1%,145,1.2
+T3,ssn,20000,BbB 5%,274,2.3
+T3,ssn,20000,BbB 10%,624,5.2
+T3,ssn,20000,BbB 20%,2821,24.9
+T3,storm,1000,Classic monocut,24,3.7
+T3,storm,1000,Classic multicut,11,1.7
+T3,storm,1000,BbB 1%,21,3.2
+T3,storm,1000,BbB 5%,8,1.3
+T3,storm,1000,BbB 10%,6,1.0
+T3,storm,1000,BbB 20%,8,1.3
+T3,storm,5000,Classic monocut,114,2.1
+T3,storm,5000,Classic multicut,106,1.9
+T3,storm,5000,BbB 1%,175,3.2
+T3,storm,5000,BbB 5%,60,1.1
+T3,storm,5000,BbB 10%,55,1.0
+T3,storm,5000,BbB 20%,65,1.2
+T3,storm,10000,Classic monocut,224,1.4
+T3,storm,10000,Classic multicut,496,3.2
+T3,storm,10000,BbB 1%,492,3.2
+T3,storm,10000,BbB 5%,156,1.0
+T3,storm,10000,BbB 10%,159,1.0
+T3,storm,10000,BbB 20%,189,1.2
+T3,storm,20000,Classic monocut,458,1.0
+T3,storm,20000,Classic multicut,2370,5.2
+T3,storm,20000,BbB 1%,1390,3.0
+T3,storm,20000,BbB 5%,580,1.3
+T3,storm,20000,BbB 10%,672,1.5
+T3,storm,20000,BbB 20%,588,1.3
+T3,20term,1000,Classic monocut,577,15.2
+T3,20term,1000,Classic multicut,757,19.9
+T3,20term,1000,BbB 1%,38,1.0
+T3,20term,1000,BbB 5%,82,2.2
+T3,20term,1000,BbB 10%,49,1.3
+T3,20term,1000,BbB 20%,74,1.9
+T3,20term,5000,Classic monocut,3506,5.6
+T3,20term,5000,Classic multicut,24429,38.6
+T3,20term,5000,BbB 1%,634,1.0
+T3,20term,5000,BbB 5%,2101,3.3
+T3,20term,5000,BbB 10%,1335,2.1
+T3,20term,5000,BbB 20%,2247,3.6
+T3,20term,10000,Classic monocut,6901,3.0
+T3,20term,10000,Classic multicut,inf,>19.9
+T3,20term,10000,BbB 1%,2270,1.0
+T3,20term,10000,BbB 5%,10733,4.7
+T3,20term,10000,BbB 10%,6199,2.7
+T3,20term,10000,BbB 20%,10413,4.6
+T3,20term,20000,Classic monocut,13687,1.3
+T3,20term,20000,Classic multicut,inf,>6.2
+T3,20term,20000,BbB 1%,20625,1.7
+T3,20term,20000,BbB 5%,inf,>4.2
+T3,20term,20000,BbB 10%,inf,>4.2
+T3,20term,20000,BbB 20%,inf,>4.2
+T3,Fleet20_3,1000,Classic monocut,533,9.1
+T3,Fleet20_3,1000,Classic multicut,225,3.9
+T3,Fleet20_3,1000,BbB 1%,145,2.5
+T3,Fleet20_3,1000,BbB 5%,95,1.7
+T3,Fleet20_3,1000,BbB 10%,102,1.7
+T3,Fleet20_3,1000,BbB 20%,74,1.2
+T3,Fleet20_3,5000,Classic monocut,2757,1.5
+T3,Fleet20_3,5000,Classic multicut,5330,2.9
+T3,Fleet20_3,5000,BbB 1%,2417,1.3
+T3,Fleet20_3,5000,BbB 5%,1950,1.0
+T3,Fleet20_3,5000,BbB 10%,1873,1.0
+T3,Fleet20_3,5000,BbB 20%,2097,1.1
+T3,Fleet20_3,10000,Classic monocut,5710,1.0
+T3,Fleet20_3,10000,Classic multicut,28933,5.1
+T3,Fleet20_3,10000,BbB 1%,9903,1.7
+T3,Fleet20_3,10000,BbB 5%,19913,3.4
+T3,Fleet20_3,10000,BbB 10%,8537,1.5
+T3,Fleet20_3,10000,BbB 20%,21383,3.7
+T3,Fleet20_3,20000,Classic monocut,11300,1.0
+T3,Fleet20_3,20000,Classic multicut,inf,>4.1
+T3,Fleet20_3,20000,BbB 1%,34900,3.1
+T3,Fleet20_3,20000,BbB 5%,inf,>3.8
+T3,Fleet20_3,20000,BbB 10%,inf,>3.9
+T3,Fleet20_3,20000,BbB 20%,inf,>3.9
+T3,product,1000,Classic monocut,1947,19.0
+T3,product,1000,Classic multicut,186,1.8
+T3,product,1000,BbB 1%,270,2.6
+T3,product,1000,BbB 5%,123,1.2
+T3,product,1000,BbB 10%,105,1.0
+T3,product,1000,BbB 20%,103,1.0
+T3,product,5000,Classic monocut,10467,7.6
+T3,product,5000,Classic multicut,3497,2.5
+T3,product,5000,BbB 1%,3730,2.7
+T3,product,5000,BbB 5%,1873,1.4
+T3,product,5000,BbB 10%,1483,1.1
+T3,product,5000,BbB 20%,1377,1.0
+T3,product,10000,Classic monocut,20200,3.7
+T3,product,10000,Classic multicut,15200,2.8
+T3,product,10000,BbB 1%,13300,2.5
+T3,product,10000,BbB 5%,6893,1.3
+T3,product,10000,BbB 10%,5583,1.0
+T3,product,10000,BbB 20%,5397,1.0
+T3,product,20000,Classic monocut,43000,1.9
+T3,product,20000,Classic multicut,inf,>2.0
+T3,product,20000,BbB 1%,inf,>1.9
+T3,product,20000,BbB 5%,29700,1.3
+T3,product,20000,BbB 10%,24733,1.1
+T3,product,20000,BbB 20%,23067,1.0
+T4,LandS,1000,Classic monocut,2,2.5
+T4,LandS,1000,Classic 1% CutAggr,1,1.3
+T4,LandS,1000,Classic 5% CutAggr,1,1.7
+T4,LandS,1000,BbB 1% CutAggr,2,2.1
+T4,LandS,1000,BbB 5% CutAggr,0.88,1.1
+T4,LandS,1000,BbB 10% CutAggr,0.78,1.0
+T4,LandS,1000,BbB 20% CutAggr,0.89,1.1
+T4,LandS,5000,Classic monocut,11,2.6
+T4,LandS,5000,Classic 1% CutAggr,7,1.8
+T4,LandS,5000,Classic 5% CutAggr,8,2.0
+T4,LandS,5000,BbB 1% CutAggr,9,2.3
+T4,LandS,5000,BbB 5% CutAggr,5,1.1
+T4,LandS,5000,BbB 10% CutAggr,4,1.0
+T4,LandS,5000,BbB 20% CutAggr,4,1.1
+T4,LandS,10000,Classic monocut,22,2.7
+T4,LandS,10000,Classic 1% CutAggr,16,2.0
+T4,LandS,10000,Classic 5% CutAggr,19,2.3
+T4,LandS,10000,BbB 1% CutAggr,16,2.0
+T4,LandS,10000,BbB 5% CutAggr,8,1.0
+T4,LandS,10000,BbB 10% CutAggr,8,1.0
+T4,LandS,10000,BbB 20% CutAggr,9,1.2
+T4,LandS,20000,Classic monocut,45,2.6
+T4,LandS,20000,Classic 1% CutAggr,34,1.9
+T4,LandS,20000,Classic 5% CutAggr,39,2.3
+T4,LandS,20000,BbB 1% CutAggr,44,2.6
+T4,LandS,20000,BbB 5% CutAggr,17,1.0
+T4,LandS,20000,BbB 10% CutAggr,18,1.0
+T4,LandS,20000,BbB 20% CutAggr,20,1.2
+T4,gbd,1000,Classic monocut,2,3.6
+T4,gbd,1000,Classic 1% CutAggr,1,2.0
+T4,gbd,1000,Classic 5% CutAggr,2,2.7
+T4,gbd,1000,BbB 1% CutAggr,2,2.7
+T4,gbd,1000,BbB 5% CutAggr,0.61,1.0
+T4,gbd,1000,BbB 10% CutAggr,0.78,1.3
+T4,gbd,1000,BbB 20% CutAggr,0.93,1.5
+T4,gbd,5000,Classic monocut,12,3.6
+T4,gbd,5000,Classic 1% CutAggr,9,2.6
+T4,gbd,5000,Classic 5% CutAggr,10,3.0
+T4,gbd,5000,BbB 1% CutAggr,9,2.7
+T4,gbd,5000,BbB 5% CutAggr,3,1.0
+T4,gbd,5000,BbB 10% CutAggr,4,1.1
+T4,gbd,5000,BbB 20% CutAggr,4,1.3
+T4,gbd,10000,Classic monocut,23,3.7
+T4,gbd,10000,Classic 1% CutAggr,19,3.1
+T4,gbd,10000,Classic 5% CutAggr,21,3.3
+T4,gbd,10000,BbB 1% CutAggr,15,2.3
+T4,gbd,10000,BbB 5% CutAggr,6,1.0
+T4,gbd,10000,BbB 10% CutAggr,8,1.3
+T4,gbd,10000,BbB 20% CutAggr,9,1.5
+T4,gbd,20000,Classic monocut,48,3.6
+T4,gbd,20000,Classic 1% CutAggr,41,3.0
+T4,gbd,20000,Classic 5% CutAggr,46,3.4
+T4,gbd,20000,BbB 1% CutAggr,41,3.1
+T4,gbd,20000,BbB 5% CutAggr,14,1.0
+T4,gbd,20000,BbB 10% CutAggr,15,1.1
+T4,gbd,20000,BbB 20% CutAggr,19,1.4
+T4,ssn,1000,Classic monocut,2408,175.8
+T4,ssn,1000,Classic 1% CutAggr,24,1.8
+T4,ssn,1000,Classic 5% CutAggr,142,10.5
+T4,ssn,1000,BbB 1% CutAggr,14,1.0
+T4,ssn,1000,BbB 5% CutAggr,61,4.5
+T4,ssn,1000,BbB 10% CutAggr,134,9.8
+T4,ssn,1000,BbB 20% CutAggr,242,17.7
+T4,ssn,5000,Classic monocut,13460,150.6
+T4,ssn,5000,Classic 1% CutAggr,399,4.5
+T4,ssn,5000,Classic 5% CutAggr,1582,17.7
+T4,ssn,5000,BbB 1% CutAggr,89,1.0
+T4,ssn,5000,BbB 5% CutAggr,322,3.6
+T4,ssn,5000,BbB 10% CutAggr,659,7.4
+T4,ssn,5000,BbB 20% CutAggr,1322,14.8
+T4,ssn,10000,Classic monocut,25901,140.4
+T4,ssn,10000,Classic 1% CutAggr,1246,6.7
+T4,ssn,10000,Classic 5% CutAggr,4858,26.1
+T4,ssn,10000,BbB 1% CutAggr,185,1.0
+T4,ssn,10000,BbB 5% CutAggr,707,3.8
+T4,ssn,10000,BbB 10% CutAggr,1423,7.7
+T4,ssn,10000,BbB 20% CutAggr,2914,15.8
+T4,ssn,20000,Classic monocut,inf,>98.4
+T4,ssn,20000,Classic 1% CutAggr,8603,20.0
+T4,ssn,20000,Classic 5% CutAggr,26122,58.9
+T4,ssn,20000,BbB 1% CutAggr,441,1.0
+T4,ssn,20000,BbB 5% CutAggr,1615,3.7
+T4,ssn,20000,BbB 10% CutAggr,3386,7.7
+T4,ssn,20000,BbB 20% CutAggr,6757,15.4
+T4,storm,1000,Classic monocut,24,3.8
+T4,storm,1000,Classic 1% CutAggr,12,2.0
+T4,storm,1000,Classic 5% CutAggr,15,2.4
+T4,storm,1000,BbB 1% CutAggr,12,1.9
+T4,storm,1000,BbB 5% CutAggr,6,1.0
+T4,storm,1000,BbB 10% CutAggr,7,1.1
+T4,storm,1000,BbB 20% CutAggr,9,1.5
+T4,storm,5000,Classic monocut,114,3.4
+T4,storm,5000,Classic 1% CutAggr,72,2.1
+T4,storm,5000,Classic 5% CutAggr,94,2.8
+T4,storm,5000,BbB 1% CutAggr,52,1.5
+T4,storm,5000,BbB 5% CutAggr,34,1.0
+T4,storm,5000,BbB 10% CutAggr,36,1.1
+T4,storm,5000,BbB 20% CutAggr,55,1.6
+T4,storm,10000,Classic monocut,224,3.0
+T4,storm,10000,Classic 1% CutAggr,164,2.2
+T4,storm,10000,Classic 5% CutAggr,198,2.7
+T4,storm,10000,BbB 1% CutAggr,110,1.5
+T4,storm,10000,BbB 5% CutAggr,74,1.0
+T4,storm,10000,BbB 10% CutAggr,82,1.1
+T4,storm,10000,BbB 20% CutAggr,104,1.4
+T4,storm,20000,Classic monocut,458,2.9
+T4,storm,20000,Classic 1% CutAggr,369,2.3
+T4,storm,20000,Classic 5% CutAggr,423,2.6
+T4,storm,20000,BbB 1% CutAggr,226,1.4
+T4,storm,20000,BbB 5% CutAggr,163,1.0
+T4,storm,20000,BbB 10% CutAggr,169,1.1
+T4,storm,20000,BbB 20% CutAggr,238,1.5
+T4,20term,1000,Classic monocut,577,39.4
+T4,20term,1000,Classic 1% CutAggr,272,18.5
+T4,20term,1000,Classic 5% CutAggr,313,21.4
+T4,20term,1000,BbB 1% CutAggr,15,1.0
+T4,20term,1000,BbB 5% CutAggr,37,2.5
+T4,20term,1000,BbB 10% CutAggr,68,4.6
+T4,20term,1000,BbB 20% CutAggr,141,9.6
+T4,20term,5000,Classic monocut,3506,50.3
+T4,20term,5000,Classic 1% CutAggr,1604,23.2
+T4,20term,5000,Classic 5% CutAggr,1945,28.0
+T4,20term,5000,BbB 1% CutAggr,70,1.0
+T4,20term,5000,BbB 5% CutAggr,193,2.8
+T4,20term,5000,BbB 10% CutAggr,395,5.7
+T4,20term,5000,BbB 20% CutAggr,839,12.1
+T4,20term,10000,Classic monocut,6901,53.2
+T4,20term,10000,Classic 1% CutAggr,3364,26.0
+T4,20term,10000,Classic 5% CutAggr,4840,37.4
+T4,20term,10000,BbB 1% CutAggr,130,1.0
+T4,20term,10000,BbB 5% CutAggr,402,3.1
+T4,20term,10000,BbB 10% CutAggr,898,6.9
+T4,20term,10000,BbB 20% CutAggr,1978,15.3
+T4,20term,20000,Classic monocut,13687,49.1
+T4,20term,20000,Classic 1% CutAggr,7032,25.2
+T4,20term,20000,Classic 5% CutAggr,16287,57.3
+T4,20term,20000,BbB 1% CutAggr,280,1.0
+T4,20term,20000,BbB 5% CutAggr,914,3.3
+T4,20term,20000,BbB 10% CutAggr,2051,7.3
+T4,20term,20000,BbB 20% CutAggr,18312,65.2
+T4,Fleet20_3,1000,Classic monocut,533,18.9
+T4,Fleet20_3,1000,Classic 1% CutAggr,125,4.4
+T4,Fleet20_3,1000,Classic 5% CutAggr,222,7.9
+T4,Fleet20_3,1000,BbB 1% CutAggr,28,1.0
+T4,Fleet20_3,1000,BbB 5% CutAggr,42,1.5
+T4,Fleet20_3,1000,BbB 10% CutAggr,74,2.6
+T4,Fleet20_3,1000,BbB 20% CutAggr,131,4.7
+T4,Fleet20_3,5000,Classic monocut,2757,25.7
+T4,Fleet20_3,5000,Classic 1% CutAggr,903,8.4
+T4,Fleet20_3,5000,Classic 5% CutAggr,1530,14.3
+T4,Fleet20_3,5000,BbB 1% CutAggr,107,1.0
+T4,Fleet20_3,5000,BbB 5% CutAggr,211,2.0
+T4,Fleet20_3,5000,BbB 10% CutAggr,358,3.3
+T4,Fleet20_3,5000,BbB 20% CutAggr,649,6.1
+T4,Fleet20_3,10000,Classic monocut,5710,26.9
+T4,Fleet20_3,10000,Classic 1% CutAggr,2000,9.4
+T4,Fleet20_3,10000,Classic 5% CutAggr,3460,16.3
+T4,Fleet20_3,10000,BbB 1% CutAggr,212,1.0
+T4,Fleet20_3,10000,BbB 5% CutAggr,440,2.1
+T4,Fleet20_3,10000,BbB 10% CutAggr,721,3.4
+T4,Fleet20_3,10000,BbB 20% CutAggr,1310,6.2
+T4,Fleet20_3,20000,Classic monocut,11300,27.0
+T4,Fleet20_3,20000,Classic 1% CutAggr,5053,12.1
+T4,Fleet20_3,20000,Classic 5% CutAggr,7860,18.8
+T4,Fleet20_3,20000,BbB 1% CutAggr,419,1.0
+T4,Fleet20_3,20000,BbB 5% CutAggr,876,2.1
+T4,Fleet20_3,20000,BbB 10% CutAggr,1520,3.6
+T4,Fleet20_3,20000,BbB 20% CutAggr,2777,6.6
+T4,product,1000,Classic monocut,1947,20.0
+T4,product,1000,Classic 1% CutAggr,190,2.0
+T4,product,1000,Classic 5% CutAggr,431,4.4
+T4,product,1000,BbB 1% CutAggr,98,1.0
+T4,product,1000,BbB 5% CutAggr,141,1.5
+T4,product,1000,BbB 10% CutAggr,253,2.6
+T4,product,1000,BbB 20% CutAggr,505,5.2
+T4,product,5000,Classic monocut,10467,28.9
+T4,product,5000,Classic 1% CutAggr,1523,4.2
+T4,product,5000,Classic 5% CutAggr,3323,9.2
+T4,product,5000,BbB 1% CutAggr,362,1.0
+T4,product,5000,BbB 5% CutAggr,773,2.1
+T4,product,5000,BbB 10% CutAggr,1567,4.3
+T4,product,5000,BbB 20% CutAggr,2873,7.9
+T4,product,10000,Classic monocut,20200,25.0
+T4,product,10000,Classic 1% CutAggr,3827,4.8
+T4,product,10000,Classic 5% CutAggr,7757,9.7
+T4,product,10000,BbB 1% CutAggr,823,1.0
+T4,product,10000,BbB 5% CutAggr,1523,1.9
+T4,product,10000,BbB 10% CutAggr,3053,3.8
+T4,product,10000,BbB 20% CutAggr,5530,6.9
+T4,product,20000,Classic monocut,43000,25.7
+T4,product,20000,Classic 1% CutAggr,9963,6.0
+T4,product,20000,Classic 5% CutAggr,19367,11.6
+T4,product,20000,BbB 1% CutAggr,1693,1.0
+T4,product,20000,BbB 5% CutAggr,3367,2.0
+T4,product,20000,BbB 10% CutAggr,6320,3.8
+T4,product,20000,BbB 20% CutAggr,12500,7.5
+T5,LandS,1000,CPLEX Barrier,0.07,1.0
+T5,LandS,1000,Level Bundle,1,17.3
+T5,LandS,1000,In-out multicut,0.89,12.4
+T5,LandS,1000,In-out monocut,1,20.0
+T5,LandS,1000,In-out 1% CutAggr,0.71,9.7
+T5,LandS,1000,In-out 5% CutAggr,0.98,13.4
+T5,LandS,1000,BbB 1% CutAggr a=0.5,0.96,13.2
+T5,LandS,5000,CPLEX Barrier,1,1.0
+T5,LandS,5000,Level Bundle,7,9.0
+T5,LandS,5000,In-out multicut,8,10.5
+T5,LandS,5000,In-out monocut,9,10.5
+T5,LandS,5000,In-out 1% CutAggr,5,6.0
+T5,LandS,5000,In-out 5% CutAggr,6,7.2
+T5,LandS,5000,BbB 1% CutAggr a=0.5,5,6.7
+T5,LandS,10000,CPLEX Barrier,1,1.0
+T5,LandS,10000,Level Bundle,14,14.0
+T5,LandS,10000,In-out multicut,24,23.6
+T5,LandS,10000,In-out monocut,16,15.6
+T5,LandS,10000,In-out 1% CutAggr,10,9.7
+T5,LandS,10000,In-out 5% CutAggr,11,11.1
+T5,LandS,10000,BbB 1% CutAggr a=0.5,9,9.0
+T5,LandS,20000,CPLEX Barrier,5,1.0
+T5,LandS,20000,Level Bundle,27,6.8
+T5,LandS,20000,In-out multicut,62,16.5
+T5,LandS,20000,In-out monocut,41,10.4
+T5,LandS,20000,In-out 1% CutAggr,22,5.6
+T5,LandS,20000,In-out 5% CutAggr,22,5.5
+T5,LandS,20000,BbB 1% CutAggr a=0.5,21,5.4
+T5,gbd,1000,CPLEX Barrier,0.04,1.0
+T5,gbd,1000,Level Bundle,2,61.2
+T5,gbd,1000,In-out multicut,1,36.6
+T5,gbd,1000,In-out monocut,2,58.8
+T5,gbd,1000,In-out 1% CutAggr,1,33.6
+T5,gbd,1000,In-out 5% CutAggr,2,44.8
+T5,gbd,1000,BbB 1% CutAggr a=0.5,0.88,25.6
+T5,gbd,5000,CPLEX Barrier,0.17,1.0
+T5,gbd,5000,Level Bundle,10,60.1
+T5,gbd,5000,In-out multicut,10,60.9
+T5,gbd,5000,In-out monocut,10,64.0
+T5,gbd,5000,In-out 1% CutAggr,7,41.8
+T5,gbd,5000,In-out 5% CutAggr,8,47.1
+T5,gbd,5000,BbB 1% CutAggr a=0.5,4,24.8
+T5,gbd,10000,CPLEX Barrier,0.35,1.0
+T5,gbd,10000,Level Bundle,24,69.5
+T5,gbd,10000,In-out multicut,23,67.5
+T5,gbd,10000,In-out monocut,21,61.7
+T5,gbd,10000,In-out 1% CutAggr,16,45.7
+T5,gbd,10000,In-out 5% CutAggr,17,50.3
+T5,gbd,10000,BbB 1% CutAggr a=0.5,8,22.2
+T5,gbd,20000,CPLEX Barrier,0.91,1.0
+T5,gbd,20000,Level Bundle,44,48.8
+T5,gbd,20000,In-out multicut,82,89.8
+T5,gbd,20000,In-out monocut,54,60.6
+T5,gbd,20000,In-out 1% CutAggr,30,34.3
+T5,gbd,20000,In-out 5% CutAggr,34,39.1
+T5,gbd,20000,BbB 1% CutAggr a=0.5,17,18.5
+T5,ssn,1000,CPLEX Barrier,32,6.0
+T5,ssn,1000,Level Bundle,90,17.1
+T5,ssn,1000,In-out multicut,6,1.0
+T5,ssn,1000,In-out monocut,137,27.3
+T5,ssn,1000,In-out 1% CutAggr,10,1.8
+T5,ssn,1000,In-out 5% CutAggr,19,3.6
+T5,ssn,1000,BbB 1% CutAggr a=0.5,8,1.5
+T5,ssn,5000,CPLEX Barrier,310,10.6
+T5,ssn,5000,Level Bundle,657,22.2
+T5,ssn,5000,In-out multicut,31,1.0
+T5,ssn,5000,In-out monocut,795,27.4
+T5,ssn,5000,In-out 1% CutAggr,70,2.4
+T5,ssn,5000,In-out 5% CutAggr,133,4.5
+T5,ssn,5000,BbB 1% CutAggr a=0.5,47,1.6
+T5,ssn,10000,CPLEX Barrier,1223,20.3
+T5,ssn,10000,Level Bundle,1501,25.2
+T5,ssn,10000,In-out multicut,63,1.0
+T5,ssn,10000,In-out monocut,1464,23.3
+T5,ssn,10000,In-out 1% CutAggr,171,2.9
+T5,ssn,10000,In-out 5% CutAggr,312,5.2
+T5,ssn,10000,BbB 1% CutAggr a=0.5,91,1.5
+T5,ssn,20000,CPLEX Barrier,2619,13.7
+T5,ssn,20000,Level Bundle,3109,16.3
+T5,ssn,20000,In-out multicut,243,1.3
+T5,ssn,20000,In-out monocut,2861,15.2
+T5,ssn,20000,In-out 1% CutAggr,400,2.1
+T5,ssn,20000,In-out 5% CutAggr,736,3.9
+T5,ssn,20000,BbB 1% CutAggr a=0.5,191,1.0
+T5,storm,1000,CPLEX Barrier,41,5.8
+T5,storm,1000,Level Bundle,15,2.1
+T5,storm,1000,In-out multicut,9,1.3
+T5,storm,1000,In-out monocut,14,2.1
+T5,storm,1000,In-out 1% CutAggr,8,1.1
+T5,storm,1000,In-out 5% CutAggr,9,1.4
+T5,storm,1000,BbB 1% CutAggr a=0.5,7,1.0
+T5,storm,5000,CPLEX Barrier,316,9.7
+T5,storm,5000,Level Bundle,76,2.3
+T5,storm,5000,In-out multicut,41,1.3
+T5,storm,5000,In-out monocut,62,1.9
+T5,storm,5000,In-out 1% CutAggr,49,1.5
+T5,storm,5000,In-out 5% CutAggr,52,1.6
+T5,storm,5000,BbB 1% CutAggr a=0.5,33,1.0
+T5,storm,10000,CPLEX Barrier,764,11.8
+T5,storm,10000,Level Bundle,145,2.3
+T5,storm,10000,In-out multicut,125,1.9
+T5,storm,10000,In-out monocut,201,3.1
+T5,storm,10000,In-out 1% CutAggr,99,1.5
+T5,storm,10000,In-out 5% CutAggr,110,1.7
+T5,storm,10000,BbB 1% CutAggr a=0.5,65,1.0
+T5,storm,20000,CPLEX Barrier,2390,17.4
+T5,storm,20000,Level Bundle,288,2.1
+T5,storm,20000,In-out multicut,573,4.2
+T5,storm,20000,In-out monocut,252,1.8
+T5,storm,20000,In-out 1% CutAggr,211,1.5
+T5,storm,20000,In-out 5% CutAggr,232,1.7
+T5,storm,20000,BbB 1% CutAggr a=0.5,137,1.0
+T5,20term,1000,CPLEX Barrier,14,1.3
+T5,20term,1000,Level Bundle,217,20.9
+T5,20term,1000,In-out multicut,36,3.5
+T5,20term,1000,In-out monocut,114,10.8
+T5,20term,1000,In-out 1% CutAggr,27,2.6
+T5,20term,1000,In-out 5% CutAggr,44,4.3
+T5,20term,1000,BbB 1% CutAggr a=0.5,10,1.0
+T5,20term,5000,CPLEX Barrier,82,1.7
+T5,20term,5000,Level Bundle,1044,21.2
+T5,20term,5000,In-out multicut,482,9.7
+T5,20term,5000,In-out monocut,681,13.8
+T5,20term,5000,In-out 1% CutAggr,197,4.0
+T5,20term,5000,In-out 5% CutAggr,269,5.5
+T5,20term,5000,BbB 1% CutAggr a=0.5,50,1.0
+T5,20term,10000,CPLEX Barrier,199,2.0
+T5,20term,10000,Level Bundle,2450,24.4
+T5,20term,10000,In-out multicut,2805,27.9
+T5,20term,10000,In-out monocut,1190,11.8
+T5,20term,10000,In-out 1% CutAggr,474,4.7
+T5,20term,10000,In-out 5% CutAggr,593,5.9
+T5,20term,10000,BbB 1% CutAggr a=0.5,100,1.0
+T5,20term,20000,CPLEX Barrier,455,2.3
+T5,20term,20000,Level Bundle,4843,24.7
+T5,20term,20000,In-out multicut,10992,56.0
+T5,20term,20000,In-out monocut,1754,8.9
+T5,20term,20000,In-out 1% CutAggr,1010,5.1
+T5,20term,20000,In-out 5% CutAggr,1371,7.0
+T5,20term,20000,BbB 1% CutAggr a=0.5,197,1.0
+T5,Fleet20_3,1000,CPLEX Barrier,23,1.3
+T5,Fleet20_3,1000,Level Bundle,107,6.2
+T5,Fleet20_3,1000,In-out multicut,50,2.9
+T5,Fleet20_3,1000,In-out monocut,93,5.4
+T5,Fleet20_3,1000,In-out 1% CutAggr,26,1.5
+T5,Fleet20_3,1000,In-out 5% CutAggr,41,2.4
+T5,Fleet20_3,1000,BbB 1% CutAggr a=0.5,17,1.0
+T5,Fleet20_3,5000,CPLEX Barrier,269,3.6
+T5,Fleet20_3,5000,Level Bundle,500,6.7
+T5,Fleet20_3,5000,In-out multicut,719,9.6
+T5,Fleet20_3,5000,In-out monocut,473,6.3
+T5,Fleet20_3,5000,In-out 1% CutAggr,184,2.4
+T5,Fleet20_3,5000,In-out 5% CutAggr,250,3.3
+T5,Fleet20_3,5000,BbB 1% CutAggr a=0.5,75,1.0
+T5,Fleet20_3,10000,CPLEX Barrier,809,5.5
+T5,Fleet20_3,10000,Level Bundle,1004,6.9
+T5,Fleet20_3,10000,In-out multicut,3747,25.6
+T5,Fleet20_3,10000,In-out monocut,1029,7.0
+T5,Fleet20_3,10000,In-out 1% CutAggr,435,3.0
+T5,Fleet20_3,10000,In-out 5% CutAggr,590,4.0
+T5,Fleet20_3,10000,BbB 1% CutAggr a=0.5,146,1.0
+T5,Fleet20_3,20000,CPLEX Barrier,2446,7.9
+T5,Fleet20_3,20000,Level Bundle,2730,8.8
+T5,Fleet20_3,20000,In-out multicut,17000,54.7
+T5,Fleet20_3,20000,In-out monocut,1780,5.8
+T5,Fleet20_3,20000,In-out 1% CutAggr,1018,3.3
+T5,Fleet20_3,20000,In-out 5% CutAggr,1313,4.2
+T5,Fleet20_3,20000,BbB 1% CutAggr a=0.5,310,1.0
+T5,product,1000,CPLEX Barrier,179,2.3
+T5,product,1000,Level Bundle,625,8.2
+T5,product,1000,In-out multicut,81,1.1
+T5,product,1000,In-out monocut,513,6.7
+T5,product,1000,In-out 1% CutAggr,113,1.5
+T5,product,1000,In-out 5% CutAggr,183,2.4
+T5,product,1000,BbB 1% CutAggr a=0.5,76,1.0
+T5,product,5000,CPLEX Barrier,2121,6.7
+T5,product,5000,Level Bundle,3200,10.3
+T5,product,5000,In-out multicut,1127,3.6
+T5,product,5000,In-out monocut,2690,8.7
+T5,product,5000,In-out 1% CutAggr,787,2.5
+T5,product,5000,In-out 5% CutAggr,1380,4.4
+T5,product,5000,BbB 1% CutAggr a=0.5,312,1.0
+T5,product,10000,CPLEX Barrier,4397,8.0
+T5,product,10000,Level Bundle,7173,13.0
+T5,product,10000,In-out multicut,5357,9.8
+T5,product,10000,In-out monocut,5730,10.4
+T5,product,10000,In-out 1% CutAggr,1970,3.6
+T5,product,10000,In-out 5% CutAggr,3133,5.7
+T5,product,10000,BbB 1% CutAggr a=0.5,552,1.0
+T5,product,20000,CPLEX Barrier,15463,13.6
+T5,product,20000,Level Bundle,14300,12.5
+T5,product,20000,In-out multicut,inf,>40.5
+T5,product,20000,In-out monocut,12333,10.8
+T5,product,20000,In-out 1% CutAggr,4887,4.3
+T5,product,20000,In-out 5% CutAggr,7983,7.0
+T5,product,20000,BbB 1% CutAggr a=0.5,1140,1.0

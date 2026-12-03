@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# written by the study notebooks when they run
+studies/*/config.json
+studies/*/run.slurm
+studies/*/run_ef.slurm
+studies/*/runner.pid
+studies/*/results.zip
+studies/*/results/*.log
+studies/*/results/slurm*.out
+studies/*/results/last_session*.json
+studies/*/results/runner_deadline*.txt
+studies/*/results/NO_RESUBMIT
+studies/*/results/memory_*.json
+
+# raw traces live in the release asset raw_traces.zip; only those used by the figures are tracked
+studies/*/results/traces/*
+!studies/1_replication/results/traces/*_20000_20000_BbB_1__CutAggr_a=0.5.npy
+!studies/1_replication/results/traces/*_20000_20000_In-out_1__CutAggr.npy
+!studies/1_replication/results/traces/*_20000_20000_BbB_1__CutAggr.npy
+!studies/1_replication/results/traces/*_20000_20000_Classic_1__CutAggr.npy
